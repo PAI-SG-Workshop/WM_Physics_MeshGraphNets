@@ -1,0 +1,17 @@
+{
+ "name": "wm_meshgraphnets",
+ "group": "WM_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than the reference",
+ "metric": "20-step roll-out position RMSE",
+ "value": 0.0836,
+ "chance": 0.0408,
+ "first10_loss": 286.27322,
+ "last10_loss": 35.84084,
+ "gpu_h": 0.016,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 13:30",
+ "notes": "MeshGraphNets (Pfaff et al. 2021): mass-spring cloth, 6-step message passing, noise 0.003; 40 train / 10 test trajectories, 64 nodes, 210 springs; 5000 steps; seed 777"
+}
